@@ -9,9 +9,6 @@ I'm a final-year Computer Engineering student at MSA University, interested in A
 
 ## Skills
 
-- **Languages:** Python, C++, Embedded C
-- **Object-oriented programming:** classes, encapsulation, inheritance, file handling
-- **Operating systems:** process scheduling, priority queues, mutexes and atomic variables
-- **Embedded systems:** ATmega32 (AVR), LCD and keypad interfacing, timers
-- **Tools:** Visual Studio, Atmel Studio, Proteus
+- **Languages:** Python, C++
+- **Skills:** OOP, File Handling, Scheduling, Embedded Systems
 - **Interests:** AI models, AI agents, RAG
