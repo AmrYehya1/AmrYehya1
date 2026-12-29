@@ -14,6 +14,4 @@ I'm a final-year Computer Engineering student at MSA University, interested in A
   <img src="assets/stack-light.svg" width="100%" alt="React, Python, C++, HTML5, MySQL, Docker, TensorFlow, Keras, C, Node.js, JavaScript">
 </picture>
 
-<br>
-
-**Interests:** AI models, AI agents, RAG
+<p><br><b>Interests:</b> AI models, AI agents, RAG</p>
