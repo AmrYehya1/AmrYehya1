@@ -15,3 +15,10 @@ I'm a final-year Computer Engineering student at MSA University, interested in A
 </picture>
 
 <p><br><b>Interests:</b> AI models, AI agents, RAG</p>
+
+## GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="28 commits, 0 PRs, 0 issues, 0 stars, 10 repos">
+</picture>
